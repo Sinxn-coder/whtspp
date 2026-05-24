@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .dashboard-content {
+            text-align: center;
+        }
+        .success-icon {
+            width: 80px;
+            height: 80px;
+            background: rgba(16, 185, 129, 0.1);
+            color: var(--success);
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 0 auto 24px;
+            border: 2px solid rgba(16, 185, 129, 0.2);
+        }
+        .success-icon svg {
+            width: 40px;
+            height: 40px;
+        }
+    </style>
+</head>
+<body>
+    <div class="background-decor">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+    </div>
+
+    <div class="card glass">
+        <div class="dashboard-content">
+            <div class="success-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+            </div>
+            <h2>Welcome Back!</h2>
+            <p class="subtitle mb-4">You have successfully verified your phone number.</p>
+            
+            <div class="instruction-box">
+                <p><strong>Your account is active.</strong> Your login details have been securely saved to the database.</p>
+            </div>
+            
+            <button class="btn btn-secondary mt-4" onclick="logout()">
+                Log Out
+            </button>
+        </div>
+    </div>
+
+    <script>
+        function logout() {
+            window.location.href = "/";
+        }
+    </script>
+</body>
+</html>
